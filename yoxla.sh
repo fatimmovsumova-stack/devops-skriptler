@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "SSH serverinin veziyyeti:"
+echo "SSH servisinin veziyyeti:"
 
 if systemctl is-active --quiet ssh; then
       echo "SSH servisi isleyir"
