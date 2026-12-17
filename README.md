@@ -1,4 +1,4 @@
-# Sirketin DevOps aletleri
+# Sirketin DevOps aletleri - Server yoxlama skriptleri
 
 Ad: Fatime Movsumova
 
