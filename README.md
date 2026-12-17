@@ -13,3 +13,13 @@ Bu repository Bash skriptlerinden ibaretdir.
 - yoxla.sh
 - salam2.sh
 - vaxt.sh
+
+##Istifade
+Repozitoriyani klonlamaq ucun:
+
+git clone https://github.com/fatimmovsumova-stack/devops-skriptler
+
+skripti ise salmaq ucun:
+
+chmod +x vaxt.sh
+./vaxt.sh
