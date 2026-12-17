@@ -1,4 +1,4 @@
-# DevOps Skriptler
+# Server yoxlama skriptleri
 
 Ad: Fatime Movsumova
 
