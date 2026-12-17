@@ -1,4 +1,4 @@
-# DevOps Skriptler
+# Sirketin DevOps aletleri
 
 Ad: Fatime Movsumova
 
