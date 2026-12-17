@@ -23,3 +23,6 @@ skripti ise salmaq ucun:
 
 chmod +x vaxt.sh
 ./vaxt.sh
+
+## Komanda üzvü
+- Xanim Mammedova – GitHub: milearno70
